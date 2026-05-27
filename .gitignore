@@ -1,0 +1,72 @@
+# === 凭证 - 绝不入库 ===
+env.ps1
+
+# === 运行时缓存和日志 ===
+*.log
+backups/
+cache/
+file-history/
+history.jsonl
+ide/
+plans/
+session-env/
+sessions/
+shell-snapshots/
+tasks/
+telemetry/
+temp/
+tmp/
+.last-cleanup
+.last-good
+security_warnings_state_*.json
+data.db
+.library/
+index-errors.log
+maintenance_last_run
+maintenance_ref
+
+# === venv 和包管理 ===
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+*.egg-info/
+
+# === 插件缓存 ===
+plugins/cache/
+plugins/marketplaces/
+plugins/data/
+
+# === 会话数据 ===
+projects/
+scheduled_tasks.json
+
+# === OpenClaw 运行时 ===
+openclaw/cron/jobs-state.json
+openclaw/cron/runs/
+openclaw/flows/registry.sqlite*
+openclaw/memory/
+openclaw/crash-reports/
+openclaw/health-logs/
+openclaw/logs/
+openclaw/agents/
+openclaw/canvas/
+openclaw/tasks/
+openclaw/media/
+openclaw/openclaw-weixin/
+openclaw/npm/
+openclaw/gateway-restart-intent.json
+openclaw/exec-approvals.json
+openclaw/*.last-good
+
+# === 系统 ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.git/
+gitdata/
+*.tmp
+__pycache__/
+*.pyc
